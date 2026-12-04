@@ -198,7 +198,7 @@ const skills = [
     [
         'Jaringan Komputer',
         'Computer Networking',
-        'MikroTik, TCP/IP, IPv4, IPv6, IP Address Configuration, DHCP Server & Client, Routing, NAT, Firewall, Hotspot, VLAN, DNS, LAN, Bandwidth Management, Network Troubleshooting.'
+        'Cisco Paket Tracer, MikroTik, TCP/IP, IPv4, IPv6, IP Address Configuration, DHCP Server & Client, Routing, NAT, Firewall, Hotspot, VLAN, DNS, LAN, Bandwidth Management, Network Troubleshooting.'
     ],
     [
         'Infrastruktur IT & Administrasi Sistem',

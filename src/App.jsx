@@ -7,9 +7,10 @@ const sections = [['about','Tentang','About'],['projects','Proyek','Projects'],[
 function External({href,children,...props}){return <a href={href} target="_blank" rel="noopener noreferrer" {...props}>{children} ↗</a>}
 const galleries = {
   pos: [
+    ['morojoyo-poster.jpeg', 'Poster Sistem Informasi Tahu Bakso Morojoyo', 'Morojoyo Information System Poster'],
     ['morojoyo.png', 'Halaman depan Morojoyo', 'Morojoyo homepage'],
     ['pos-report.png', 'Laporan keuangan per cabang', 'Financial report by outlet']
-  ],
+],
   lab: [
     ['lab-home.png', 'Halaman utama laboratorium', 'Laboratory homepage'],
     ['lab-admin.png', 'Dashboard administrator', 'Administrator dashboard']
